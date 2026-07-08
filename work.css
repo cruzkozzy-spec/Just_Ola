@@ -658,13 +658,13 @@ PORTFOLIO
   flex-direction: column;
   justify-content: flex-end;
   padding: 30px;
-  opacity: 0;
+  opacity: 1;
   transition: 0.35s;
 }
 
-.project:hover .overlay {
+/* .project:hover .overlay {
   opacity: 1;
-}
+} */
 
 .overlay h3 {
   margin-bottom: 10px;
